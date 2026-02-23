@@ -1,0 +1,18 @@
+# secrets
+.env
+**/.env
+
+# envs
+.venv/
+**/.venv/
+
+# python
+__pycache__/
+*.pyc
+
+# notebooks
+.ipynb_checkpoints/
+
+# misc
+.vscode/
+graph.png

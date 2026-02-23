@@ -1,0 +1,7 @@
+alpaca-py>=0.43.2
+graphviz>=0.21
+langgraph>=1.0.9
+openai>=2.21.0
+pydantic>=2.12.5
+python-dotenv>=1.2.1
+pytz>=2025.2

@@ -1,0 +1,13 @@
+Metadata-Version: 2.4
+Name: langgraph-trading-bot
+Version: 0.1.0
+Summary: Add your description here
+Requires-Python: >=3.11
+Description-Content-Type: text/markdown
+Requires-Dist: alpaca-py>=0.43.2
+Requires-Dist: graphviz>=0.21
+Requires-Dist: langgraph>=1.0.9
+Requires-Dist: openai>=2.21.0
+Requires-Dist: pydantic>=2.12.5
+Requires-Dist: python-dotenv>=1.2.1
+Requires-Dist: pytz>=2025.2
